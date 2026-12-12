@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/api/client.ts","./src/components/accountstable.tsx","./src/components/activitylog.tsx","./src/components/ledgertable.tsx","./src/components/meshvisualizer.tsx","./src/components/packetlab.tsx","./src/components/paymentcomposer.tsx","./src/crypto/clienthybridcrypto.ts"],"version":"5.9.3"}
